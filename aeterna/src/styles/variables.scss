@@ -1,0 +1,22 @@
+// User Variables
+$deep-charcoal: #1a1a1a;
+$antique-gold: #c5a059;
+$off-white: #f4f4f4;
+$glass-blur: rgba(255, 255, 255, 0.1);
+
+// Typography
+$font-serif: 'Playfair Display', serif;
+$font-sans: 'Montserrat', sans-serif;
+
+// Mixins
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin glass-effect {
+  background: $glass-blur;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

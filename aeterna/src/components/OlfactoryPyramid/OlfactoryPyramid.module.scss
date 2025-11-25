@@ -1,0 +1,76 @@
+@import '../../styles/variables.scss';
+
+.pyramid {
+    padding: 8rem 2rem;
+    background-color: $deep-charcoal;
+    color: $off-white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &__title {
+        font-family: $font-serif;
+        font-size: 2.5rem;
+        margin-bottom: 4rem;
+        color: $antique-gold;
+    }
+
+    &__container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 4rem;
+        max-width: 600px;
+        width: 100%;
+        padding-left: 2rem; // Space for the line
+    }
+
+    &__line {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 2px;
+        height: 100%;
+        background: linear-gradient(to bottom, $off-white, $antique-gold);
+        transform-origin: top;
+    }
+
+    &__item {
+        position: relative;
+        padding-left: 2rem;
+
+        &::before {
+            content: '';
+            position: absolute;
+            left: -2.4rem; // Align with line
+            top: 0.8rem;
+            width: 10px;
+            height: 10px;
+            background: $antique-gold;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba($antique-gold, 0.5);
+        }
+    }
+
+    &__phase {
+        font-family: $font-sans;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: rgba($off-white, 0.5);
+        margin-bottom: 0.5rem;
+    }
+
+    &__note {
+        font-family: $font-serif;
+        font-size: 2rem;
+        color: $off-white;
+    }
+
+    &__desc {
+        font-family: $font-sans;
+        font-size: 1rem;
+        opacity: 0.7;
+        margin-top: 0.5rem;
+    }
+}

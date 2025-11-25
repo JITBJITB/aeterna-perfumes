@@ -1,0 +1,94 @@
+@import '../../styles/variables.scss';
+
+.purchase {
+    padding: 6rem 2rem;
+    background-color: $deep-charcoal;
+    color: $off-white;
+
+    &__container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+    }
+
+    &__column {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2rem;
+        border: 1px solid rgba($off-white, 0.1);
+        transition: all 0.3s ease;
+
+        &:hover {
+            border-color: rgba($antique-gold, 0.3);
+            background: rgba($off-white, 0.02);
+        }
+
+        &--hero {
+            border-color: $antique-gold;
+        }
+    }
+
+    &__title {
+        font-family: $font-serif;
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        color: $antique-gold;
+    }
+
+    &__price {
+        font-family: $font-sans;
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+        font-weight: 300;
+    }
+
+    &__description {
+        font-family: $font-sans;
+        font-size: 1rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+        opacity: 0.8;
+    }
+
+    &__button {
+        padding: 1rem 2rem;
+        background: transparent;
+        border: 1px solid $antique-gold;
+        color: $antique-gold;
+        font-family: $font-sans;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-top: auto;
+
+        &:hover {
+            background: $antique-gold;
+            color: $deep-charcoal;
+        }
+
+        &--primary {
+            background: $antique-gold;
+            color: $deep-charcoal;
+
+            &:hover {
+                background: lighten($antique-gold, 10%);
+            }
+        }
+    }
+
+    &__disclaimer {
+        margin-top: 1rem;
+        font-size: 0.8rem;
+        opacity: 0.6;
+        font-style: italic;
+    }
+}
